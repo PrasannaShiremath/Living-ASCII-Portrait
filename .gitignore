@@ -1,0 +1,50 @@
+# =====================================
+# Python virtual environments
+# =====================================
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Downloaded AI models
+.models/
+*.task
+*.tflite
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Backup and temporary files
+*.bak
+*.backup.*
+*.log
+*.tmp
+
+# Experimental debugging images
+*-clean.jpg
+*-preview.jpg
+crop-test.jpg
+eye-overlay-2.jpg
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# =====================================
+# KEEP EXAMPLE PROJECT ASSETS
+# =====================================
+!portrait.png
+!portrait-data.js
+!portrait-preview/
+!portrait-preview/**
